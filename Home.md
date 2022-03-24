@@ -2,16 +2,16 @@
 # **CFLoader map creation step by step guide**
 
 ## **Table of Contents**  
-1. [Requirements](https://github.com/Drubilka/CFloader/wiki/Home/_edit#1-requirements) 
-2. [Making a map mod](https://github.com/Drubilka/CFloader/wiki/Home/_edit#2-making-a-map-mod)  
-    2.1. [Installing all necessary Unity software](https://github.com/Drubilka/CFloader/wiki/Home/_edit#21-installing-all-necessary-unity-software)   
-       2.1.1. [Installing Unity Hub](https://github.com/Drubilka/CFloader/wiki/Home/_edit#211-installing-unity-hub)  
-       2.1.2. [Installing Unity v2020.3.2f](https://github.com/Drubilka/CFloader/wiki/Home/_edit#212-installing-unity-v202032f)  
-    2.2. [Preparing Unity for map creation](https://github.com/Drubilka/CFloader/wiki/Home/_edit#22-preparing-unity-for-map-creation)<br>
-    2.3. [Setting up Unity scene](https://github.com/Drubilka/CFloader/wiki/Home/_edit#23-setting-up-unity-scene)<br>
-    2.4. [Importing your map into Unity](https://github.com/Drubilka/CFloader/wiki/Home/_edit#24-importing-your-map-into-unity) <br>
-    2.5. [Saving the map prefab](https://github.com/Drubilka/CFloader/wiki/Home/_edit#25-building-the-asset-bundle)<br>
-    2.6. [Building the asset bundle](https://github.com/Drubilka/CFloader/wiki/Home/_edit#26-building-the-asset-bundle)<br>
+1. [Requirements](#1-requirements) 
+2. [Making a map mod](#2-making-a-map-mod)  
+    2.1. [Installing all necessary Unity software](#21-installing-all-necessary-unity-software)   
+       2.1.1. [Installing Unity Hub](#211-installing-unity-hub)  
+       2.1.2. [Installing Unity v2020.3.2f](#212-installing-unity-v202032f)  
+    2.2. [Preparing Unity for map creation](#22-preparing-unity-for-map-creation)<br>
+    2.3. [Setting up Unity scene](#23-setting-up-unity-scene)<br>
+    2.4. [Importing your map into Unity](#24-importing-your-map-into-unity) <br>
+    2.5. [Saving the map prefab](#25-building-the-asset-bundle)<br>
+    2.6. [Building the asset bundle](#26-building-the-asset-bundle)<br>
   
 ## 1. Requirements
 
