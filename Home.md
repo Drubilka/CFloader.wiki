@@ -2,16 +2,16 @@
 # **CFLoader map creation step by step guide**
 
 ## **Table of Contents**  
-1. Requirements
-2. Making a map mod
-    2.1. Installing all necessary Unity software
-       2.1.1. Installing Unity Hub
-       2.1.2. Installing Unity v2020.3.2f
-    2.2. Preparing Unity for map creation
-    2.3. Setting up Unity scene
-    2.4. Importing your map into Unity
-    2.5. Saving the map prefab
-    2.6. Building the asset bundle  
+1. Requirements  
+2. Making a map mod  
+    2.1. Installing all necessary Unity software   
+       2.1.1. Installing Unity Hub  
+       2.1.2. Installing Unity v2020.3.2f  
+    2.2. Preparing Unity for map creation  
+    2.3. Setting up Unity scene  
+    2.4. Importing your map into Unity  
+    2.5. Saving the map prefab  
+    2.6. Building the asset bundle    
   
 ## 1. Requirements
 
