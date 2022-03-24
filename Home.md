@@ -29,8 +29,6 @@ For building maps you will need:
 Visit the Unity official site: https://unity3d.com/get-unity/download
 Select “Download Unity Hub” and start the installer once it finishes download.
 
-![](https://drive.google.com/file/d/162FC1vnwtHq_-4vGnQPNXHO3_qy4dcrM/view?usp=sharing)
-
 Unity Hub: Setup
 
 Review the license terms and choose install location
