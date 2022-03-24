@@ -36,8 +36,11 @@ Unity Hub: Setup
 Review the license terms and choose install location
 
 ![](https://github.com/Drubilka/CFloader/blob/main/images/2.png)
+---
 ![](https://github.com/Drubilka/CFloader/blob/main/images/3.png)
+---
 ![](https://github.com/Drubilka/CFloader/blob/main/images/4.png)
+---
 ![](https://github.com/Drubilka/CFloader/blob/main/images/5.png)
 
 ## 2.1.2. Installing Unity v2020.3.2f
