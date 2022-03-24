@@ -24,7 +24,7 @@ For building maps you will need:
 
 ## 2. Making a map mod
 ### 2.1. Installing all necessary Unity software
-#### 2.1.1. Installing Unity Hub
+### 2.1.1. Installing Unity Hub
 
 ![](https://github.com/Drubilka/CFloader/blob/main/images/1.png)
 
