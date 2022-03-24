@@ -26,6 +26,8 @@ For building maps you will need:
 ## 2.1. Installing all necessary Unity software
 ## 2.1.1. Installing Unity Hub
 
+![](https://github.com/Drubilka/CFloader/blob/main/images/1.png)
+
 Visit the Unity official site: https://unity3d.com/get-unity/download
 Select “Download Unity Hub” and start the installer once it finishes download.
 
