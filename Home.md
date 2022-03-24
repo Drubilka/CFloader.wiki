@@ -21,12 +21,15 @@ For building maps you will need:
 
 - Unity 2020.3.2f
 - Any 3d modeling software (blender is used in this guide)
-2. Making a map mod
-2.1. Installing all necessary Unity software
-2.1.1. Installing Unity Hub
+
+## 2. Making a map mod
+## 2.1. Installing all necessary Unity software
+## 2.1.1. Installing Unity Hub
 
 Visit the Unity official site: https://unity3d.com/get-unity/download
 Select “Download Unity Hub” and start the installer once it finishes download.
+
+![](https://drive.google.com/file/d/162FC1vnwtHq_-4vGnQPNXHO3_qy4dcrM/view?usp=sharing)
 
 Unity Hub: Setup
 
