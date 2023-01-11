@@ -118,17 +118,12 @@ Create an empty object called spawnpoint and move it to ModMapRoot
 
 Visit https://github.com/Unity-Technologies/AssetBundles-Browser/releases/
 
-Select the Source code (tar.gz) Download
+Select the Source code (zip) Download
 
 ![](https://github.com/Drubilka/CFloader/blob/main/images/26.png)
 
-Move AssetBundles-Browser-1.7.0.tar.gz into your Unity Assets Folder
-
-![](https://github.com/Drubilka/CFloader/blob/main/images/27.png)
-
-Select Window tab in Unity
-
-Select Package Manager
+Extract AssetBundles-Browser-1.7.0.zip into your Unity Assets Folder. Open the package manager.
+Click on "+" and select "Add package from disk"
 
 ![](https://github.com/Drubilka/CFloader/blob/main/images/28.png)  
 ![](https://github.com/Drubilka/CFloader/blob/main/images/29.png)  
