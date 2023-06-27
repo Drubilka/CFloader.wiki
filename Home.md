@@ -6,7 +6,7 @@
 2. [Making a map mod](#2-making-a-map-mod)  
     2.1. [Installing all necessary Unity software](#21-installing-all-necessary-unity-software)   
        2.1.1. [Installing Unity Hub](#211-installing-unity-hub)  
-       2.1.2. [Installing Unity v2020.3.2f](#212-installing-unity-v202032f)  
+       2.1.2. [Installing Unity v2020.3.25f](#212-installing-unity-v202032f)  
     2.2. [Preparing Unity for map creation](#22-preparing-unity-for-map-creation)<br>
     2.3. [Setting up Unity scene](#23-setting-up-unity-scene)<br>
     2.4. [Importing your map into Unity](#24-importing-your-map-into-unity) <br>
@@ -17,7 +17,7 @@
 
 For building maps you will need:
 
-- Unity 2020.3.2f
+- Unity 2020.3.25f
 - Any 3d modeling software (blender is used in this guide)
 
 ## 2. Making a map mod
@@ -38,13 +38,13 @@ Review the license terms and choose install location
 ![](https://github.com/Drubilka/CFloader/blob/main/images/4.png)  
 ![](https://github.com/Drubilka/CFloader/blob/main/images/5.png)  
 
-## 2.1.2. Installing Unity v2020.3.2f
+## 2.1.2. Installing Unity v2020.3.25f
 
 Visit the Unity version archive: https://unity3d.com/get-unity/download/archive
 
 Select “Unity Hub” download icon.
 
-This will download 2020.3.2f
+This will download 2020.3.25f
 
 ![](https://github.com/Drubilka/CFloader/blob/main/images/6.png)  
 ![](https://github.com/Drubilka/CFloader/blob/main/images/7.png)  
